@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Opportunities</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d; 
+      color: #f5f5f5;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 25px;
+      color: #00e6e6;
+    }
+
+    
+    .search-box {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 40px;
+      gap: 10px;
+    }
+
+    .search-box input {
+      padding: 10px;
+      width: 60%;
+      border: none;
+      border-radius: 5px;
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+    }
+
+    .search-box a {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 5px;
+      background-color: #00e6e6;
+      color: #121212;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .search-box a:hover {
+      background-color: #00b3b3;
+      transform: scale(1.05);
+    }
+
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      justify-items: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 350px;
+      padding: 20px;
+      border-radius: 12px;
+      background-color: #1e1e1e;
+      border: 1px solid #2a2a2a;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 230, 230, 0.3);
+      border-color: #00e6e6;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.3rem;
+      color: #00e6e6;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #ddd;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      padding: 8px 15px;
+      border-radius: 6px;
+      background-color: #00e6e6;
+      color: #121212;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .card a:hover {
+      background-color: #00b3b3;
+      transform: scale(1.05);
+    }
+
+    
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Internship Opportunities</h1>
+
+    
+    <div class="search-box">
+      <input type="text" placeholder="Search for internships...">
+      <a href="https://example.com" target="_blank">Search</a>
+    </div>
+
+    
+    <div class="grid">
+      <div class="card">
+        <h2>Frontend Developer Intern</h2>
+        <p>Work with React & CSS to build modern web applications.</p>
+        <a href="https://example.com" target="_blank">Apply Now</a>
+      </div>
+
+      <div class="card">
+        <h2>Data Analyst Intern</h2>
+        <p>Analyze datasets and create insightful reports & dashboards.</p>
+        <a href="https://example.com" target="_blank">Apply Now</a>
+      </div>
+
+      <div class="card">
+        <h2>UI/UX Design Intern</h2>
+        <p>Create wireframes, prototypes and design stunning interfaces.</p>
+        <a href="https://example.com" target="_blank">Apply Now</a>
+      </div>
+
+      <div class="card">
+        <h2>Product Management Intern</h2>
+        <p>Assist in defining product strategy and feature roadmaps.</p>
+        <a href="https://example.com" target="_blank">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
